@@ -7,7 +7,7 @@
 
 ***
 
-## Chinese
+## 简体中文
 - [librime 向 WebAssembly 的移植](https://github.com/FydeOS/fydeRhythm/wiki/librime-%E5%90%91-WebAssembly-%E7%9A%84%E7%A7%BB%E6%A4%8D)
 - [开发调试](https://github.com/FydeOS/fydeRhythm/wiki/%E5%BC%80%E5%8F%91%E8%B0%83%E8%AF%95)
 - [输入方案管理](https://github.com/FydeOS/fydeRhythm/wiki/%E8%BE%93%E5%85%A5%E6%96%B9%E6%A1%88%E7%AE%A1%E7%90%86)
