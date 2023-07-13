@@ -1,4 +1,3 @@
-# Wiki for fydeRhythm
 ## English 
 - [Porting librime to WebAssembly](https://github.com/FydeOS/fydeRhythm/wiki/Porting-librime-to-WebAssembly)
 - [Development and Debugging](https://github.com/FydeOS/fydeRhythm/wiki/Development-and-Debugging)
